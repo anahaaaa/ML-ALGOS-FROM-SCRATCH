@@ -62,10 +62,12 @@ ML_ALGOS_FROM_SCRATCH/
 ### Installation
 
 ```bash
+
 git clone https://github.com/yourusername/ML_ALGOS_FROM_SCRATCH
 cd ML_ALGOS_FROM_SCRATCH
 pip install numpy matplotlib jupyter
 jupyter notebook
+
 ```
 
 ---
